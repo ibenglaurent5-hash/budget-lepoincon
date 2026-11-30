@@ -1,0 +1,16 @@
+{
+  "name": "Budget Mission",
+  "short_name": "Budget Mission",
+  "description": "Gérer le budget et les dépenses de ses missions",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f6fb",
+  "theme_color": "#00a0e8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
